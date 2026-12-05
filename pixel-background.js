@@ -12,7 +12,7 @@
     cancelAnimationFrame(protectionFrame);
     protectionFrame=requestAnimationFrame(()=>{
       protectionFrame=0;
-      const boxes=[...document.querySelectorAll('main .link-card,main .saweria-widget,main iframe,main .mascot-stage,main h1,main h2,main h3,main h4,main p,main .section-description,main .ongoing-card,main .ongoing-home-card,main .thanks-card,main .developer-roblox-card,main .project-card,main .hero-world,main .mascot-float')]
+      const boxes=[...document.querySelectorAll('main .link-card,main .sociabuzz-widget,main iframe,main .mascot-stage,main h1,main h2,main h3,main h4,main p,main .section-description,main .ongoing-card,main .ongoing-home-card,main .thanks-card,main .developer-roblox-card,main .project-card,main .hero-world,main .mascot-float')]
         .map(element=>element.getBoundingClientRect()).filter(rect=>rect.width&&rect.height&&rect.bottom>0&&rect.top<innerHeight);
       layer.querySelectorAll('.floating-pixel').forEach(stage=>{
         const rect=stage.querySelector('button').getBoundingClientRect();
